@@ -4,7 +4,10 @@ module.exports = async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
  
-  const KEY = 'b19e4cd843e00917790fe943a72fa418e60ea05c924935d7845492c4f084922c';
+  // 공공데이터포털(data.go.kr)에서 본인 인증키를 발급받아 환경변수로 넣으세요.
+  // 이 파일에는 키를 커밋하지 않습니다.
+  const KEY = process.env.DATA_GO_KR_KEY || '';
+  if (!KEY) return res.status(500).json({ok:false,error:'DATA_GO_KR_KEY not set'});
   const OPS = {
     cnstwk:'getBidPblancListInfoCnstwk',
     servc:'getBidPblancListInfoServc',
