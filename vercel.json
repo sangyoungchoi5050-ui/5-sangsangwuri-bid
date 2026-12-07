@@ -1,1 +1,1 @@
-{ "version": 2 }
+{ "version": 2, "functions": { "api/bids.js": { "maxDuration": 30 } } }
