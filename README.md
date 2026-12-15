@@ -5,8 +5,9 @@ keyword, and opens the tender documents — from one screen.
 
 **UI language:** Korean · Code and docs: English (the 5-part documents are in Korean)
 
-> No live demo is linked here. The earlier deployment was taken down; run it yourself with your own
-> service key (below) to see it work.
+> **Live:** https://5-sangsangwuri-bid.vercel.app — deployed on Vercel (Node 26 functions), already
+> wired to a Public Data Portal service key, so you can try a real search without setting anything up.
+> To run your own copy, use your own key as described below.
 
 ---
 
